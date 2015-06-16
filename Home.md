@@ -1,5 +1,5 @@
 # AI_Projects Wiki
-A series of artificial intelligence projects by Alec Farfan
+The AI_Projects repository is a series of artificial intelligence projects.
 
 ## Checkers
 see [checkers](https://github.com/TheHashSlingingSlasher/AI_Projects/wiki/Checkers)
