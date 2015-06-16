@@ -1,0 +1,1 @@
+_A Series of Artificial Intelligence Projects by Alec Farfan_
